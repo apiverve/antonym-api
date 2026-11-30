@@ -50,7 +50,7 @@ final _formatPatterns = {
 ///
 /// Parameters:
 /// * [word] (required) - The word to get the antonyms for
-/// * [language] - Language to return the antonyms in. Defaults to English
+/// * [language] - Language of the antonyms, as an English name or ISO code (Spanish, es, es-MX). Defaults to English. Supported: English, Spanish, Catalan, Galician, Basque, Italian, Finnish, Croatian, Bulgarian, Icelandic, Albanian, Swedish, Greek, Indonesian, Malay, Chinese, Japanese, Polish, Thai, Danish, Hebrew, Norwegian Bokmål and Norwegian Nynorsk; any other value returns a 400.
 class AntonymClient {
   final String apiKey;
   final String baseUrl;
