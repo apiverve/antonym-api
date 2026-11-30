@@ -2,9 +2,10 @@ openapi: 3.0.4
 info:
   title: Antonym Finder
   description: >-
-    Antonym Finder is an antonym lookup API that finds words with opposite
-    meanings along with their parts of speech across supported languages. Pass
-    any term and an optional language code to receive an array of antonyms.
+    Antonym Finder is an antonym lookup API that returns words with opposite
+    meanings and the part of speech of the word, from Open English WordNet. Pass
+    any English word, or set language to get antonyms in one of 22 other
+    languages such as Spanish, Italian, Japanese or Chinese.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -21,8 +22,8 @@ paths:
     get:
       summary: Antonym Finder
       description: >-
-        Antonym is a simple tool for getting the antonyms of a word. It returns
-        a list of antonyms for the given word.
+        Returns up to five antonyms of a word, most direct first, together with
+        the word's main part of speech.
       operationId: antonym
       parameters:
         - name: word
@@ -37,7 +38,13 @@ paths:
           schema:
             type: string
           required: false
-          description: Language to return the antonyms in. Defaults to English
+          description: >-
+            Language of the antonyms, as an English name or ISO code (Spanish,
+            es, es-MX). Defaults to English. Supported: English, Spanish,
+            Catalan, Galician, Basque, Italian, Finnish, Croatian, Bulgarian,
+            Icelandic, Albanian, Swedish, Greek, Indonesian, Malay, Chinese,
+            Japanese, Polish, Thai, Danish, Hebrew, Norwegian Bokmål and
+            Norwegian Nynorsk; any other value returns a 400.
           example: Spanish
       responses:
         '200':
@@ -64,11 +71,11 @@ paths:
                   word: happy
                   language: en
                   antonyms:
-                    - sad
                     - unhappy
+                    - sad
                     - miserable
-                    - depressed
-                    - glum
+                    - sorrowful
+                    - gloomy
         '401':
           description: Your request was not authorized, or your API Key was invalid
         '404':

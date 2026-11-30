@@ -1,6 +1,6 @@
 # [Antonym Finder API](https://apiverve.com/marketplace/antonym?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Antonym Finder is an antonym lookup API that finds words with opposite meanings along with their parts of speech across supported languages. Pass any term and an optional language code to receive an array of antonyms.
+Antonym Finder is an antonym lookup API that returns words with opposite meanings and the part of speech of the word, from Open English WordNet. Pass any English word, or set language to get antonyms in one of 22 other languages such as Spanish, Italian, Japanese or Chinese.
 
 The Antonym Finder API provides a simple, reliable way to integrate antonym finder functionality into your applications. Built for developers who need production-ready antonym finder capabilities without the complexity of building from scratch.
 
@@ -216,11 +216,11 @@ A real response from the Antonym Finder API:
     "word": "happy",
     "language": "en",
     "antonyms": [
-      "sad",
       "unhappy",
+      "sad",
       "miserable",
-      "depressed",
-      "glum"
+      "sorrowful",
+      "gloomy"
     ]
   }
 }
