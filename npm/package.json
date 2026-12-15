@@ -1,6 +1,6 @@
 {
   "name": "@apiverve/antonym",
-  "version": "1.2.7",
+  "version": "1.2.8",
   "description": "Antonym Finder is an antonym lookup API that returns words with opposite meanings and the part of speech of the word, from Open English WordNet. Pass any English word, or set language to get antonyms in one of 22 other languages such as Spanish, Italian, Japanese or Chinese.",
   "main": "index.js",
   "types": "index.d.ts",
